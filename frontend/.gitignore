@@ -1,0 +1,148 @@
+ # OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Windows
+desktop.ini
+*.lnk
+
+# Linux
+*~
+
+# Visual Studio Code
+.history
+*.code-workspace
+
+# Debug logs
+debug.log
+
+# Session files
+*.session
+
+# SSL/TLS certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.cert
+
+# Docker
+.dockerignore
+Dockerfile*
+docker-compose*
+.docker/
+.dockerenv
+
+# Kubernetes
+*.yaml
+*.yml
+*.kubeconfig
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Compression files
+*.gz
+*.zip
+*.tar
+*.tgz
+*.rar
+*.7z
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Database dumps
+*.dump
+*.sql
+*.sqlite
+*.db
+
+# Documentation
+docs/_build/
+_site/
+
+# Package managers
+package-lock.json
+yarn.lock
+
+# Local development files
+local.settings.json
+*.local
+*.dev
+development.*
+
+# Build artifacts
+dist/
+build/
+out/
+release/
+
+# Log directories
+logs/
+
+# Test output
+test-results/
+test-report.xml
+junit.xml
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
+*.sock
+*.pid
+*.pid.lock
+*.sock
+*.pid
+*.pid.lock
+
+# Custom
+.vscode/sftp.json
+.ftpconfig
+.ftppass
+*.sublime-project
+*.sublime-workspace
+
+# Git
+.git/
+*.orig
